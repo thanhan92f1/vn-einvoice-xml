@@ -54,11 +54,11 @@ jobs:
       - run: python -m pip install build twine
       - run: python -m build
       - run: twine check --strict dist/*
-      - name: Install the wheel and parse a sample
+      - name: Install the wheel and run the CLI
         run: |
           python -m venv /tmp/venv
           /tmp/venv/bin/pip install dist/*.whl
-          /tmp/venv/bin/python -c "import vneinvoice as v; i = v.parse_file('tests/data/valid.xml'); assert not v.check(i), v.check(i)"
+          /tmp/venv/bin/vneinvoice check tests/data/valid.xml tests/data/envelope.xml
 
   gitleaks:
     runs-on: ubuntu-latest

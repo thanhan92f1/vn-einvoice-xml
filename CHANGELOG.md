@@ -6,7 +6,15 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-27
+
 ### Added
+
+- `vneinvoice` command (also `python -m vneinvoice`): `show` for a readable
+  summary, `check` with text or JSON output and `--strict`, `json` for the
+  parsed invoice, `csv` for one row per invoice or per line item.
+- Wheel and source distribution attached to GitHub releases with
+  SHA256SUMS.
 
 - Parser for Decree 123 / Circular 78 invoice XML: bare `HDon` documents and
   transmission envelopes, with or without namespaces, through defusedxml.
@@ -16,3 +24,6 @@ All notable changes to this project are documented here. The format follows
   format, symbol year, line, subtotal, VAT and grand total arithmetic,
   VAT rate values and amount-in-words comparison.
 - `spell()` and `words_match()` for Vietnamese amounts in words.
+
+[Unreleased]: https://github.com/thanhan92f1/vn-einvoice-xml/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/thanhan92f1/vn-einvoice-xml/releases/tag/v0.1.0
