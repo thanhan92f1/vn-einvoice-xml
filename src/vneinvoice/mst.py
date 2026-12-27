@@ -27,6 +27,6 @@ def is_valid_mst(value: str) -> bool:
     digits = m.group(1)
     if m.group(2) == "000":
         return False
-    total = sum(int(d) * w for d, w in zip(digits[:9], _WEIGHTS))
+    total = sum(int(d) * w for d, w in zip(digits[:9], _WEIGHTS, strict=True))
     check = 10 - total % 11
     return check < 10 and check == int(digits[9])
