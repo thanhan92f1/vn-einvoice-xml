@@ -22,7 +22,7 @@ ruff check .
 mypy
 ```
 
-CI runs the tests on Python 3.9 to 3.13 (Linux) and 3.13 (Windows), plus
+CI runs the tests on Python 3.10 to 3.14 (Linux) and 3.13 (Windows), plus
 ruff, mypy in strict mode and a wheel build.
 
 ## Pull requests

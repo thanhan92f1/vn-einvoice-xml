@@ -38,7 +38,7 @@ pip install "vn-einvoice-xml @ https://github.com/thanhan92f1/vn-einvoice-xml/re
 
 Wheels and source archives are attached to each
 [release](https://github.com/thanhan92f1/vn-einvoice-xml/releases) together
-with `SHA256SUMS`. Python 3.9 or newer; the only dependency is
+with `SHA256SUMS`. Python 3.10 or newer; the only dependency is
 [defusedxml](https://pypi.org/project/defusedxml/).
 
 ## Command line
