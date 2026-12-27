@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic sample inside a transmission envelope, with a namespace. -->
+<TDiep xmlns="urn:example:einvoice">
+  <TTChung>
+    <PBan>2.1.0</PBan>
+    <MLTDiep>200</MLTDiep>
+  </TTChung>
+  <DLieu>
+    <HDon>
+      <DLHDon>
+        <TTChung>
+          <KHMSHDon>2</KHMSHDon>
+          <KHHDon>K26TBH</KHHDon>
+          <SHDon>7</SHDon>
+          <NLap>2026-01-05</NLap>
+          <DVTTe>USD</DVTTe>
+          <TGia>25000</TGia>
+        </TTChung>
+        <NDHDon>
+          <NBan>
+            <Ten>Hộ kinh doanh Ví Dụ</Ten>
+            <MST>0109109100-001</MST>
+          </NBan>
+          <NMua>
+            <HVTNMHang>Khách lẻ</HVTNMHang>
+          </NMua>
+          <DSHHDVu>
+            <HHDVu>
+              <TChat>1</TChat>
+              <STT>1</STT>
+              <THHDVu>Consulting hour</THHDVu>
+              <SLuong>2.5</SLuong>
+              <DGia>40.10</DGia>
+              <ThTien>100.25</ThTien>
+            </HHDVu>
+          </DSHHDVu>
+          <TToan>
+            <TgTCThue>100.25</TgTCThue>
+            <TgTTTBSo>100.25</TgTTTBSo>
+            <TgTTTBChu>One hundred US dollars and twenty-five cents</TgTTTBChu>
+          </TToan>
+        </NDHDon>
+      </DLHDon>
+      <DSCKS>
+        <NBan>
+          <ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#"/>
+        </NBan>
+      </DSCKS>
+    </HDon>
+  </DLieu>
+</TDiep>
